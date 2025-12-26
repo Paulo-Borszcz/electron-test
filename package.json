@@ -1,0 +1,22 @@
+{
+  "name": "commander",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Paulo-Borszcz/electron-test.git"
+  },
+  "author": "Paulo Felipe Borszcz",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Paulo-Borszcz/electron-test/issues"
+  },
+  "homepage": "https://github.com/Paulo-Borszcz/electron-test#readme",
+  "devDependencies": {
+    "electron": "^39.2.7"
+  }
+}

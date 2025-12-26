@@ -1,0 +1,16 @@
+/node_modules
+
+/dist
+/out
+.compiled.*
+
+npm-debug.log*
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.idea/
+.vscode/
+
+logs/
+*.log
